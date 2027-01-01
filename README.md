@@ -1,6 +1,7 @@
+<p align="center"><img src="assets/header.svg" alt="docs header" width="100%"/></p>
+
 <div align="center">
 
-# 🗄️ Database Infrastructure Documentation
 
 **A centralized knowledge base for database & infrastructure operations**
 
